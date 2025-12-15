@@ -1,0 +1,20 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: image-ai-agent
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: image-ai-agent
+  template:
+    metadata:
+      labels:
+        app: image-ai-agent
+    spec:
+      containers:
+        - name: image-ai-agent
+          image: your-docker-image
+          ports:
+            - containerPort: 8080

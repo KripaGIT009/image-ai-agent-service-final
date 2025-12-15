@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://<HOST>:5432/<DB>
+    username: <USER>
+    password: <PASS>
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+openai:
+  apiKey: ""
